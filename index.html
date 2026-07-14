@@ -2,43 +2,37 @@
 <title>Moonela — Supplier Quality Check</title><style>
 :root{--gold:#B08A3E;--dark:#171717;--bg:#f7f4ee;--cream:#FBF4E2}*{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:#222}
-header{background:var(--dark);color:#fff;padding:30px 22px;text-align:center}
-header h1{margin:0;font-size:24px;letter-spacing:4px}header .g{color:var(--gold);font-weight:700}
-header p{margin:10px auto 0;color:#d8cfbb;font-size:14px;max-width:640px;line-height:1.5}
-.wrap{max-width:1180px;margin:0 auto;padding:22px 18px}
-h2{font-size:17px;border-left:4px solid var(--gold);padding-left:10px;margin:6px 0 16px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px}
-.step{background:#fff;border:1px solid #e7e0d2;border-radius:14px;padding:16px 18px;position:relative}
-.step .n{width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;margin-bottom:10px}
-.step h3{margin:0 0 6px;font-size:14px}.step p{margin:0;font-size:13px;color:#555;line-height:1.45}
-.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 20px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:13px 22px;border-radius:10px}
-.btn.main{background:var(--gold);color:#fff;box-shadow:0 3px 10px rgba(176,138,62,.35)}
-.btn.ghost{background:#fff;color:#5a4a22;border:1px solid var(--gold)}
-.note{font-size:13px;color:#777;background:var(--cream);border:1px solid #eadfc4;border-radius:10px;padding:10px 14px;margin-bottom:18px}
+header{background:var(--dark);color:#fff;padding:32px 22px;text-align:center}
+header h1{margin:0;font-size:23px;letter-spacing:4px}header .g{color:var(--gold);font-weight:700}
+header p{margin:12px auto 0;color:#d8cfbb;font-size:14px;max-width:600px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:34px 18px 10px}
+.stepper{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:30px}
+.st{flex:1 1 210px;background:#fff;border:1px solid #e7e0d2;border-radius:14px;padding:20px 18px 16px;position:relative;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.st .n{position:absolute;top:-15px;left:18px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 3px 7px rgba(176,138,62,.45)}
+.st h3{margin:12px 0 7px;font-size:14px}.st p{margin:0;font-size:13px;color:#555;line-height:1.5}
+.cta{text-align:center;margin:6px 0 30px}
+.btn{display:inline-block;text-decoration:none;font-weight:800;font-size:18px;letter-spacing:.3px;color:#fff;background:var(--gold);padding:18px 40px;border-radius:12px;box-shadow:0 5px 16px rgba(176,138,62,.4);transition:transform .1s}
+.btn:hover{transform:translateY(-1px)}
+.sub{display:block;margin-top:11px;font-size:12.5px;color:#8a7a55}
 .frame{background:#fff;border:1px solid #e7e0d2;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.06)}
-.frame iframe{width:100%;height:78vh;border:0;display:block}
-footer{text-align:center;color:#999;font-size:12px;padding:24px}
-.tag{display:inline-block;font-size:11px;font-weight:700;color:#8a6d1f;background:var(--cream);border:1px solid var(--gold);border-radius:20px;padding:3px 10px}
+.frame iframe{width:100%;height:80vh;border:0;display:block}
+footer{text-align:center;color:#999;font-size:12px;padding:26px}
 </style></head><body>
 <header>
 <h1>M O O N E L A · <span class="g">QUALITY CHECK</span></h1>
-<p>Thank you for helping us keep quality high. Please review our best-selling products and tell us, for each one, whether the <b>material</b> and the <b>finished item</b> match our specifications and our website photos. It only takes a few seconds per product, and everything saves automatically.</p>
+<p>Please review our best-selling products and tell us, for each one, whether the material and the finished item match our specifications and our website photos. It only takes a few seconds per product.</p>
 </header>
 <div class="wrap">
-<h2>What to do — 4 simple steps</h2>
-<div class="steps">
-<div class="step"><div class="n">1</div><h3>Look at our product</h3><p>Check the site photo and open the product page to see how it should look.</p></div>
-<div class="step"><div class="n">2</div><h3>Photograph yours & upload</h3><p>When you receive / make the item, take a photo of YOUR product and upload it into that product's own Drive folder (link in the "Upload your photo here" column).</p></div>
-<div class="step"><div class="n">3</div><h3>Rate it</h3><p>Choose <b>Material</b> (Yes / Medium / No), <b>Quality</b> (Good / Medium / Bad) and <b>Photo match</b> (Perfect / Medium / No), and add your SKU.</p></div>
-<div class="step"><div class="n">4</div><h3>Explain any mismatch</h3><p>Use the <b>Details</b> column to say what is different. Rows already filled = issues our customers reported — please confirm or correct them.</p></div>
+<div class="stepper">
+<div class="st"><div class="n">1</div><h3>Look at our product</h3><p>Check our site photo and open the product page to see how it should look.</p></div>
+<div class="st"><div class="n">2</div><h3>Photograph yours &amp; upload</h3><p>Take a photo of YOUR product and upload it into that product's own Drive folder (link inside its row).</p></div>
+<div class="st"><div class="n">3</div><h3>Rate each item</h3><p>Set Material (Yes / Medium / No), Quality (Good / Medium / Bad) and Photo match (Perfect / Medium / No), and add your SKU.</p></div>
+<div class="st"><div class="n">4</div><h3>Explain any mismatch</h3><p>Use Details for anything that differs. Rows already filled = issues we noticed, please confirm or correct.</p></div>
 </div>
 <div class="cta">
-<a class="btn main" href="https://docs.google.com/spreadsheets/d/1_xYAqd5iG0oqDBWRn7lrbSFasRbZmEbTfojSqBfto5I/edit" target="_blank">▶ Open &amp; fill the checklist</a>
-<a class="btn ghost" href="https://drive.google.com/drive/folders/1eZkX92K5905usAGDYs8jPS-tq5u-m-Wd" target="_blank">📁 Your photo upload folders</a>
-<span class="tag">Everything saves automatically</span>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1_xYAqd5iG0oqDBWRn7lrbSFasRbZmEbTfojSqBfto5I/edit" target="_blank">▶ Open the checklist</a>
+<span class="sub">Opens the sheet in full screen — or fill it directly below.</span>
 </div>
-<div class="note">The checklist below is live and editable — you can fill it in right here, or click "Open &amp; fill the checklist" to open it full screen.</div>
 <div class="frame">
 <iframe src="https://docs.google.com/spreadsheets/d/1_xYAqd5iG0oqDBWRn7lrbSFasRbZmEbTfojSqBfto5I/edit?rm=minimal&widget=true" loading="lazy"></iframe>
 </div>
